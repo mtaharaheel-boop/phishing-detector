@@ -1,0 +1,7 @@
+url,label
+http://google.com,0
+https://facebook.com,0
+http://youtube.com,0
+http://secure-paypal-login.com,1
+http://login-facebook-security.com,1
+http://verify-bank-account-now.com,1
